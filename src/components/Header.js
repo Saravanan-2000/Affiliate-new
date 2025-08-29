@@ -13,6 +13,7 @@ function Header() {
         <Link to="/contact" style={{ margin: "0 10px", color: "white" }}>Contact</Link>
       </nav>
     </header>
+    
   );
 }
 
